@@ -110,3 +110,26 @@
 }
 
 .education-highlight{border:1px solid #57716e;border-left:3px solid #9acbbb;border-radius:6px;background:rgba(154,203,187,.07);padding:22px;margin:28px 0}.education-highlight .eyebrow{margin:0 0 12px}.education-highlight h3{font-size:19px;line-height:1.5;margin:0;color:#f4f8f7}.education-highlight>p:last-child{font:12px var(--mono);color:#9acbbb;margin:12px 0 0}#education{scroll-margin-top:110px;background:var(--soft);padding-inline:18px;border-left:3px solid var(--accent)}
+
+.career-group {
+  display: grid;
+  grid-template-columns: minmax(190px, .8fr) minmax(0, 1.6fr);
+  gap: 2rem;
+  padding: 2.5rem 0;
+  border-top: 1px solid var(--line);
+}
+.career-group h3 {
+  margin: 0;
+  color: var(--accent);
+  font: 500 .875rem/1.6 var(--mono);
+  text-transform: uppercase;
+}
+.career-entries article + article { border-top: 1px solid var(--line); margin-top: 1.5rem; padding-top: 1.5rem; }
+.career-entries h4 { margin: 0 0 .35rem; font: 500 1.5rem/1.25 var(--display); }
+.career-entries p { margin: .3rem 0; color: var(--muted); font-size: 1rem; }
+.career-entries .career-date { color: var(--accent); font: .875rem/1.6 var(--mono); }
+.career-entries .career-organisation { margin-bottom: 1.5rem; font: 600 1rem/1.5 var(--body); }
+.career-group#education { background: transparent; padding-inline: 0; border-left: 0; }
+@media (max-width: 700px) {
+  .career-group { grid-template-columns: 1fr; gap: 1.25rem; padding-block: 2rem; }
+}

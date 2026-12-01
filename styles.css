@@ -12,7 +12,101 @@
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{transition:none!important;animation:none!important}}
 
 /* Classroom computer vision case study */
-.classroom-project{grid-column:1/-1;background:#f7faf9}.classroom-project .case-copy{padding:40px}.classroom-project h3{max-width:760px}.classroom-project .case-copy>p{max-width:920px}.vision-workflow{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:28px 0}.vision-workflow span{padding:18px;background:var(--soft);border:1px solid #d4e6df;border-radius:5px;font:11px/1.7 var(--mono);color:#31594f}.vision-workflow span:not(:last-child):after{content:' →';color:var(--accent)}.project-status{border-left:3px solid var(--accent);padding-left:16px}.project-status strong{color:var(--ink)}.project-details{border-block:1px solid var(--line);padding:18px 0;margin-top:24px}.project-details summary{font-size:13px;color:var(--accent);min-height:28px}.project-details h4{font-size:14px;margin:24px 0 10px}.project-details ul{padding-left:20px;color:var(--muted);font-size:13px}.project-details li{margin-block:8px}.project-details p{max-width:900px}
-@media(max-width:580px){.classroom-project .case-copy{padding:25px}.vision-workflow{grid-template-columns:1fr;gap:8px}.vision-workflow span{padding:13px}.vision-workflow span:not(:last-child):after{content:' ↓'}}
+.classroom-project {
+  grid-column: 1 / -1;
+  display: grid;
+  grid-template-columns: minmax(0, .88fr) minmax(0, 1.12fr);
+  align-items: start;
+  background: #f7faf9;
+}
+.vision-plate {
+  margin: 0;
+  overflow: hidden;
+  background: #142d32;
+  color: #effaf4;
+}
+.vision-plate img {
+  width: 100%;
+  height: auto;
+  filter: saturate(.72);
+}
+.vision-plate figcaption { padding: 1.3rem clamp(1rem, 3vw, 2.1rem); }
+.vision-plate b { font: 500 1.2rem var(--display); }
+.vision-plate ol {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .5rem 1.6rem;
+  margin: .7rem 0 0;
+  padding-left: 1.4rem;
+  font: .8125rem/1.6 var(--mono);
+  color: #c3e3d6;
+}
+.classroom-project .case-copy { padding: clamp(1.5rem, 4vw, 3.5rem); }
+.classroom-project h3 { font-size: clamp(2.1rem, 3.8vw, 3.5rem); }
+.classroom-project .case-copy p { font-size: 1rem; }
+.classroom-project .case-actions a, .talk-link {
+  display: inline-block;
+  color: var(--accent);
+  font: 600 .875rem/1.5 var(--body);
+  text-decoration: underline;
+  text-underline-offset: .3em;
+}
+.project-details { border-top: 1px solid var(--line); margin-top: 1.25rem; }
+.project-details summary { cursor: pointer; padding-block: 1rem; font-size: 1rem; color: var(--accent); }
+.project-details h4 { margin: 1.25rem 0 .25rem; }
+.project-details ul { padding-left: 1.2rem; color: var(--muted); }
+.project-details li + li { margin-top: .45rem; }
+
+/* A single focusable link covers each event card, including its photograph. */
+.linked-talk { position: relative; display: flex; flex-direction: column; }
+.linked-talk > div { display: flex; flex: 1; flex-direction: column; align-items: flex-start; }
+.linked-talk h3 { margin: .7rem 0; }
+.linked-talk .talk-label { margin: 0; font-size: .8125rem; }
+.linked-talk p:not(.talk-label) { margin: 0 0 1.25rem; font-size: 1rem; }
+.talk-link { margin-top: auto; padding-block: .65rem; }
+.talk-resources { display: flex; flex-wrap: wrap; gap: .25rem 1.25rem; }
+.talk-resources a { padding-block: .65rem; color: var(--accent); font: 600 .875rem/1.6 var(--body); }
+.talk-link::after { content: ''; position: absolute; inset: 0; }
+.linked-talk:hover, .linked-talk:focus-within { border-color: var(--accent); }
+.linked-talk:focus-within { outline: 3px solid var(--accent); outline-offset: 3px; }
+.workshop {
+  background-color: #153733;
+  background-image: radial-gradient(ellipse at top right, #24574f, transparent 68%);
+  color: #f4faf6;
+}
+.linked-talk img { aspect-ratio: 16 / 9; }
+.portrait-wrap, .captioned-project, .talk-photo { margin: 0; }
+.captioned-project { position: relative; }
+.captioned-project figcaption {
+  position: absolute;
+  right: 0;
+  bottom: 0;
+  left: 0;
+  padding: .5rem .75rem;
+  background: rgba(22, 39, 46, .9);
+  color: white;
+  font: .8125rem/1.4 var(--body);
+}
+.captioned-project .visual-badge { bottom: 3rem; }
+.talk-photo figcaption {
+  padding: .6rem 1rem;
+  background: #edf3f1;
+  color: #34534c;
+  font: .8125rem/1.5 var(--body);
+}
+.workshop img { object-position: center 35%; }
+.workshop h3 { font-size: clamp(1.9rem, 3vw, 2.6rem); line-height: 1.09; margin-bottom: 1rem; }
+.workshop .talk-label, .workshop .talk-link { color: #ade4cb; }
+.workshop p:not(.talk-label) { color: #d2e4df; }
+.workshop p.workshop-series {
+  margin: .45rem 0 .5rem;
+  font: .8125rem/1.6 var(--mono);
+}
+.workshop p.speaker-credit { font-size: .875rem; }
+
+@media (max-width: 750px) {
+  .classroom-project { grid-template-columns: 1fr; }
+  .vision-plate img { aspect-ratio: 16 / 9; object-fit: cover; object-position: center 41%; }
+}
 
 .education-highlight{border:1px solid #57716e;border-left:3px solid #9acbbb;border-radius:6px;background:rgba(154,203,187,.07);padding:22px;margin:28px 0}.education-highlight .eyebrow{margin:0 0 12px}.education-highlight h3{font-size:19px;line-height:1.5;margin:0;color:#f4f8f7}.education-highlight>p:last-child{font:12px var(--mono);color:#9acbbb;margin:12px 0 0}#education{scroll-margin-top:110px;background:var(--soft);padding-inline:18px;border-left:3px solid var(--accent)}

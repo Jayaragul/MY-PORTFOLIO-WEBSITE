@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://jayaragul.github.io/MY-PORTFOLIO-WEBSITE/sitemap.xml

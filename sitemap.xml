@@ -1,5 +1,23 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://jayaragul.github.io/MY-PORTFOLIO-WEBSITE/</loc></url>
-  <url><loc>https://jayaragul.github.io/MY-PORTFOLIO-WEBSITE/agentic-engineering.html</loc></url>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  <url>
+    <loc>https://jayaragul.github.io/MY-PORTFOLIO-WEBSITE/</loc>
+    <image:image><image:loc>https://jayaragul.github.io/MY-PORTFOLIO-WEBSITE/headshot.png</image:loc></image:image>
+    <image:image><image:loc>https://jayaragul.github.io/MY-PORTFOLIO-WEBSITE/assets/agent-harness.png</image:loc></image:image>
+    <image:image><image:loc>https://jayaragul.github.io/MY-PORTFOLIO-WEBSITE/assets/vission-visual.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jayaragul.github.io/MY-PORTFOLIO-WEBSITE/assets/slm-visual.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jayaragul.github.io/MY-PORTFOLIO-WEBSITE/ddd.png</image:loc></image:image>
+    <image:image><image:loc>https://jayaragul.github.io/MY-PORTFOLIO-WEBSITE/assets/sankhya-visual.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jayaragul.github.io/MY-PORTFOLIO-WEBSITE/assets/thulir-visual.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jayaragul.github.io/MY-PORTFOLIO-WEBSITE/attendence.jpeg</image:loc></image:image>
+    <image:image><image:loc>https://jayaragul.github.io/MY-PORTFOLIO-WEBSITE/assets/gdg-coimbatore.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jayaragul.github.io/MY-PORTFOLIO-WEBSITE/assets/gdg-madurai.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jayaragul.github.io/MY-PORTFOLIO-WEBSITE/assets/cbe-devs-ai-harness.png</image:loc></image:image>
+    <image:image><image:loc>https://jayaragul.github.io/MY-PORTFOLIO-WEBSITE/assets/into-the-llm.png</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://jayaragul.github.io/MY-PORTFOLIO-WEBSITE/agentic-engineering.html</loc>
+    <image:image><image:loc>https://jayaragul.github.io/MY-PORTFOLIO-WEBSITE/assets/agent-harness.png</image:loc></image:image>
+    <image:image><image:loc>https://jayaragul.github.io/MY-PORTFOLIO-WEBSITE/headshot.png</image:loc></image:image>
+  </url>
 </urlset>

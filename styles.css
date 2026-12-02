@@ -180,3 +180,51 @@
 }
 
 .portrait-wrap picture { display: block; height: 100%; }
+
+/* Technical speaking showcase */
+.speaking { background: #152b30; color: #f1f7f4; }
+.speaking .section-head { align-items: end; border-top: 1px solid #77958b; padding-top: 1.75rem; margin-bottom: 3rem; }
+.speaking .section-head .eyebrow { color: #a9d5c4; }
+.speaking .section-head h2 { max-width: 700px; font-size: clamp(3rem, 6.5vw, 6rem); line-height: 1; }
+.speaking .section-head > p { color: #c3d6d0; font-size: 1rem; line-height: 1.7; }
+.speaking-grid { display: grid; grid-template-columns: 1fr; gap: 0; }
+.speaking-grid .talk { border: 0; border-radius: 0; background: transparent; }
+.speaking-grid .workshop {
+  display: grid;
+  grid-template-columns: minmax(0, 1.15fr) minmax(0, .85fr);
+  background: #254c43;
+  margin-bottom: 4rem;
+}
+.speaking-grid .workshop .talk-photo img { min-height: 440px; height: 100%; }
+.speaking-grid .workshop > div { padding: clamp(2rem, 4vw, 4.25rem); }
+.speaking-grid .workshop h3 { font-size: clamp(2.2rem, 3.5vw, 3.7rem); line-height: 1.05; }
+.speaking-grid .talk:not(.workshop) {
+  display: grid;
+  grid-template-columns: minmax(220px, .65fr) minmax(0, 1.35fr);
+  gap: clamp(1.5rem, 4vw, 4rem);
+  padding: 2rem 0;
+  border-top: 1px solid #68857c;
+}
+.speaking-grid .talk:not(.workshop) > div { padding: 0; }
+.speaking-grid .talk:not(.workshop) h3 { font-size: clamp(2rem, 3.5vw, 3.2rem); line-height: 1.08; margin: .8rem 0 1rem; }
+.speaking-grid .talk:not(.workshop) p:not(.talk-label) { color: #c3d6d0; font-size: 1rem; max-width: 640px; }
+.speaking .talk-label, .speaking .linked-talk .talk-label { color: #a9d5c4; font-size: .875rem; line-height: 1.6; }
+.speaking .talk-link, .speaking .talk-resources a { color: #bcebd6; font-size: .9375rem; }
+.speaking .talk-link { margin-top: 1rem; }
+.speaking .talk span { color: #b5ccc4; border-color: #68857c; font-size: .8125rem; }
+.speaking .talk-photo figcaption { background: #1d3a34; color: #d1e4db; }
+.speaking .talk:focus-within { outline-color: #bcebd6; }
+.speaking a:focus-visible { outline-color: #bcebd6; }
+@media (max-width: 800px) {
+  .speaking-grid .workshop { grid-template-columns: 1fr; margin-bottom: 3rem; }
+  .speaking-grid .workshop .talk-photo img { min-height: 0; height: auto; }
+  .speaking-grid .talk:not(.workshop) { grid-template-columns: minmax(170px, .65fr) minmax(0, 1.35fr); }
+}
+@media (max-width: 580px) {
+  .speaking .section-head { padding-top: 1.5rem; margin-bottom: 2rem; }
+  .speaking .section-head h2 { font-size: clamp(2.8rem, 12vw, 4.25rem); }
+  .speaking-grid .workshop { margin-bottom: 2.5rem; }
+  .speaking-grid .workshop > div { padding: 1.5rem; }
+  .speaking-grid .talk:not(.workshop) { grid-template-columns: 1fr; gap: 1.25rem; padding: 1.75rem 0; }
+  .speaking-grid .talk:not(.workshop) h3 { font-size: 2.2rem; }
+}

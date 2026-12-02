@@ -135,3 +135,48 @@
 @media (max-width: 700px) {
   .career-group { grid-template-columns: 1fr; gap: 1.25rem; padding-block: 2rem; }
 }
+
+/* Editorial project and speaking layouts */
+.work-section .section-head { align-items: start; border-top: 1px solid var(--ink); padding-top: 1.5rem; }
+.work-section .section-head > p { font-size: 1rem; line-height: 1.7; padding-top: .5rem; }
+.work-section .case.featured { grid-template-columns: minmax(0, 1.05fr) minmax(0, .95fr); border-radius: 2px; }
+.work-section .case.featured .case-copy { padding: clamp(2rem, 5vw, 4.5rem); }
+.work-section .case.featured h3 { font-size: clamp(2.6rem, 5vw, 4.4rem); }
+.work-section .case.featured .case-copy > p { font-size: 1rem; }
+.work-section .case-grid { gap: 2.5rem 1.5rem; }
+.work-section .case.compact { border: 0; border-radius: 0; border-bottom: 1px solid var(--line); }
+.work-section .case.compact .case-copy { padding: 1.5rem .25rem 2rem; }
+.work-section .case.compact .case-meta { margin-bottom: 1rem; font-size: .75rem; }
+.work-section .case.compact p { font-size: 1rem; }
+.work-section .case.compact h3 { font-size: clamp(1.8rem, 2.5vw, 2.4rem); }
+.case-visual picture, .project-image picture, .talk-photo picture { display: block; width: 100%; }
+.case-visual picture { height: 100%; }
+.speaking-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); align-items: stretch; }
+.speaking-grid .talk { border-radius: 2px; }
+.speaking-grid .talk:not(.workshop) > div { padding: 1.5rem; }
+.speaking-grid .talk:not(.workshop) h3 { font-size: clamp(1.6rem, 2vw, 2rem); }
+.speaking-grid .talk:not(.workshop) p:not(.talk-label) { font-size: .9375rem; }
+.speaking-grid .workshop { grid-column: 1 / -1; display: grid; grid-template-columns: 1.1fr .9fr; }
+.speaking-grid .workshop .talk-photo { display: flex; flex-direction: column; min-width: 0; }
+.speaking-grid .workshop .talk-photo picture { flex: 1; min-height: 0; }
+.speaking-grid .workshop .talk-photo img { height: 100%; min-height: 360px; object-fit: cover; }
+.speaking-grid .workshop > div { padding: clamp(1.75rem, 3vw, 3rem); }
+.speaking-grid .talk-photo img { width: 100%; height: auto; aspect-ratio: 16 / 9; object-fit: cover; transition: transform .35s ease; }
+.talk-photo { overflow: hidden; }
+.talk-photo picture { overflow: hidden; }
+.talk:hover .talk-photo img { transform: scale(1.025); }
+@media (max-width: 800px) {
+  .work-section .case.featured, .speaking-grid .workshop { grid-template-columns: 1fr; }
+  .speaking-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .speaking-grid .workshop .talk-photo img { min-height: 0; height: auto; }
+}
+@media (max-width: 580px) {
+  .speaking-grid { grid-template-columns: 1fr; }
+  .work-section .case.featured .case-copy { padding: 1.75rem; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .talk-photo img { transition: none !important; }
+  .talk:hover .talk-photo img { transform: none; }
+}
+
+.portrait-wrap picture { display: block; height: 100%; }
